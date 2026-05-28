@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas Bootcamp FE Minggu 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Tugas Bootcamp Minggu 1</h1>
+        <p>Halaman web sederhana dengan 3 fitur interaktif</p>
+    </header>
+
+    <main>
+        <section class="section">
+            <h2>🔹 Fitur 1: Tampilkan Biodata</h2>
+            <button id="btn-bio">Tampilkan Biodata</button>
+            <div id="bio-display"></div>
+        </section>
+
+        <section class="section">
+            <h2>🔹 Fitur 2: Ubah Warna Kartu</h2>
+            <div id="color-card" class="card">Contoh Kartu</div>
+            <button id="btn-color">Acak Warna Background</button>
+        </section>
+
+        <section class="section">
+            <h2>🔹 Fitur 3: Tambah Daftar</h2>
+            <div class="input-group">
+                <input type="text" id="input-item" placeholder="Ketik teks di sini...">
+                <button id="btn-add">Tambah</button>
+            </div>
+            <ul id="item-list"></ul>
+        </section>
+    </main>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
